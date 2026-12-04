@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "804169505031",
+    "project_id": "taxi-driving-3d-370cc",
+    "storage_bucket": "taxi-driving-3d-370cc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804169505031:android:305980a823ab884125cda2",
+        "android_client_info": {
+          "package_name": "com.genigames.taxi.driving.games"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAC00QuE5BgtIdXrVepbsB9VJfNXV--kUs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
